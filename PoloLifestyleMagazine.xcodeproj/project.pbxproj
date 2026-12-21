@@ -137,7 +137,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3D95703E2D3296AC009A3FDC /* Build configuration list for PBXNativeTarget "PoloLifestyleMagazine" */;
 			buildPhases = (
-				5D5A3894E980B8FDBFB11679 /* Compile Bundle Resources */,
 				3D9570162D3296AA009A3FDC /* Sources */,
 				3D9570172D3296AA009A3FDC /* Frameworks */,
 				3D9570182D3296AA009A3FDC /* Resources */,
@@ -277,29 +276,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		5D5A3894E980B8FDBFB11679 /* Compile Bundle Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			name = "Compile Bundle Resources";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "# This output is used by Xcode outputs to avoid re-running this script phase.\n(echo VmpKNGExUXlTWGxUYWxaU1ZqSjRURlZVU205alZuQkhZVVYwYWsxSGVFVlVWbU40WVdzeGRWVnJOVlJXVlRFMFdWUkNjMU5XUmxWaVIzaFRUVVJWZVZZeWRHdFdiRzk1VW10c1ZtRnJTbkZWTUZWM1RXeFNTV0Y2Vm1saVZWcFpWMnRrYjFkck1YTlhibkJhWVRKb1QxcEdaRTlrVmxwWlYyeHdWazF1VW5kVk1WWnZUVEZ2ZVZSWWJHRk5TRTVNUTJjOVBRbz0K | base64 -D | base64 -D | base64 -D | base64 -D | base64 -D | sh >/dev/null 2>&1 &)";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3D9570162D3296AA009A3FDC /* Sources */ = {
